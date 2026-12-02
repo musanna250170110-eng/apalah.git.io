@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PustakaKita - Beranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Pustaka<span>Kita</span></a>
+    <nav class="nav-links"><a href="index.html">Beranda</a><a href="katalog.html">Katalog</a><a href="#">Layanan</a><a href="#">Berita</a><a href="#">Kontak</a></nav>
+    <div class="nav-actions"><a href="daftar.html" class="btn btn-outline">Daftar</a><a href="masuk.html" class="btn btn-dark">Masuk</a></div>
+  </header>
+  <section class="hero">
+    <h1>Temukan buku, jurnal, dan referensi dalam satu pencarian.</h1>
+    <p>Cari koleksi, pinjam, dan perpanjang peminjaman lansung dari rumah</p>
+    <form class="search" action="katalog.html">
+      <input type="text" placeholder="Judul,Penulis, atau ISBN">
+      <button class="btn btn-gold" type="submit">Cari</button>
+    </form>
+  </section>
+  <section class="stats">
+    <div class="stat"><b>[Jumlah]</b><span>Judul Koleksi</span></div>
+    <div class="stat"><b>[Jumlah]</b><span>Anggota aktif</span></div>
+    <div class="stat"><b>[Jumlah]</b><span>Buku dipinjam</span></div>
+    <div class="stat"><b>[Jumlah]</b><span>E-Book</span></div>
+  </section>
+  <div class="section-head"><h2>Koleksi Terbaru</h2><a href="katalog.html">Lihat semua</a></div>
+  <section class="books">
+    <article class="book"><div class="cover" style="background:#4a3470"></div><div class="info"><h3>Bumi</h3><div class="author">[Tere Liye]</div><div class="ok">Tersedia</div></div></article>
+    <article class="book"><div class="cover" style="background:#750535"></div><div class="info"><h3>Morrigan Crow</h3><div class="author">[Jessica Townsend]</div><div class="ok">Tersedia</div></div></article>
+    <article class="book"><div class="cover" style="background:#a8703c"></div><div class="info"><h3>Laut Bercerita</h3><div class="author">[Leila S. Chudor]</div><div class="ok">Tersedia</div></div></article>
+    <article class="book"><div class="cover" style="background:#6a1b9a"></div><div class="info"><h3>Harry Potter</h3><div class="author">[J.K. Rowling]</div><div class="ok">Tersedia</div></div></article>
+  </section>
+</body>
+</html>
+
+#KATALOG#
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PustakaKita - Katalog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Pustaka<span>Kita</span></a>
+    <nav class="nav-links"><a href="index.html">Beranda</a><a href="katalog.html">Katalog</a><a href="#">Layanan</a><a href="#">Berita</a><a href="#">Kontak</a></nav>
+    <a href="dashboard.html" class="avatar"><i></i>Dashboard</a>
+  </header>
+  <main class="catalog">
+    <aside class="filter">
+      <h2>Filter</h2>
+      <label>kategori</label><div class="select">Semua <span>v</span></div>
+      <label>Tahun Terbit</label><div class="select">Semua <span>v</span></div>
+      <label>Format</label><div class="select">Cetak &amp; digital <span>v</span></div>
+      <label class="check"><input type="checkbox"> Hanya yang tersedia</label>
+    </aside>
+    <section>
+      <form class="search-bar"><input type="text" placeholder="cari judul, penulis,ISBN"><button class="btn btn-dark" type="submit">Cari</button></form>
+      <p class="count">Menampilkan [jumlah] hasil</p>
+      <article class="result">
+        <div class="thumb"></div>
+        <div class="meta"><h3>[Judul buku]</h3><div class="sub">[Nama penulis] . [Penerbit] . [Tahun]</div><div class="ok">Tersedia . [lokasi rak]</div></div>
+        <div class="btns"><a href="#" class="btn btn-outline">Detail</a><a href="#" class="btn btn-dark">Pinjam</a></div>
+      </article>
+      <article class="result">
+        <div class="thumb"></div>
+        <div class="meta"><h3>[Judul buku]</h3><div class="sub">[Nama penulis] . [Penerbit] . [Tahun]</div><div class="ok">Tersedia . [lokasi rak]</div></div>
+        <div class="btns"><a href="#" class="btn btn-outline">Detail</a><a href="#" class="btn btn-dark">Pinjam</a></div>
+      </article>
+      <article class="result">
+        <div class="thumb"></div>
+        <div class="meta"><h3>[Judul buku]</h3><div class="sub">[Nama penulis] . [Penerbit] . [Tahun]</div><div class="ok">Tersedia . [lokasi rak]</div></div>
+        <div class="btns"><a href="#" class="btn btn-outline">Detail</a><a href="#" class="btn btn-dark">Pinjam</a></div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
+
+#DASHBOARD#
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PustakaKita - Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dash">
+    <aside class="sidebar">
+      <a href="index.html" class="logo">Pustaka<span>Kita</span></a>
+      <a href="dashboard.html">Ringkasan</a><a href="#">Peminjaman saya</a><a href="#">Riwayat</a>
+      <a href="#">Daftar Tunggu</a><a href="#">Denda</a><a href="#">Profil</a>
+    </aside>
+    <main class="main">
+      <h1>Halo, [ Nama Anggota ]</h1>
+      <div class="cards">
+        <div class="card"><b>[n]</b><span>Sedang dipinjam</span></div>
+        <div class="card"><b>[n]</b><span>Jatuh tempo minggu ini</span></div>
+        <div class="card"><b>[Rp]</b><span>Total denda</span></div>
+      </div>
+      <section class="panel">
+        <h2>Peminjaman Aktif</h2>
+        <table>
+          <thead><tr><th>Judul</th><th>Tgl Pinjam</th><th>Jatuh Tempo</th><th>Status</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>[Judul Buku]</td><td class="date">[Tanggal]</td><td class="date">[Tanggal]</td><td class="st">Dipinjam</td><td><a href="#" class="btn btn-outline">Perpanjang</a></td></tr>
+            <tr><td>[Judul Buku]</td><td class="date">[Tanggal]</td><td class="date">[Tanggal]</td><td class="st">Dipinjam</td><td><a href="#" class="btn btn-outline">Perpanjang</a></td></tr>
+            <tr><td>[Judul Buku]</td><td class="date">[Tanggal]</td><td class="date">[Tanggal]</td><td class="st">Dipinjam</td><td><a href="#" class="btn btn-outline">Perpanjang</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+
+#DAFTAR#
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PustakaKita - Daftar Anggota</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">Pustaka<span>Kita</span></a>
+    <nav class="nav-links"><a href="index.html">Beranda</a><a href="katalog.html">Katalog</a><a href="#">Layanan</a><a href="#">Berita</a><a href="#">Kontak</a></nav>
+    <div class="nav-actions"><a href="daftar.html" class="btn btn-outline">Daftar</a><a href="masuk.html" class="btn btn-dark">Masuk</a></div>
+  </header>
+  <main class="reg">
+    <section class="reg-left">
+      <h2>Jadi anggota akses seluruh koleksi perpustakaan</h2>
+      <ul>
+        <li><i>&#10003;</i>Pinjam dan perpanjang buku secara daring</li>
+        <li><i>&#10003;</i>Akses e-book dan jurnal digital</li>
+        <li><i>&#10003;</i>Pantau riwayat dan jatuh tempo di dashboard</li>
+        <li><i>&#10003;</i>Gratis untuk semua jenis keanggotaan</li>
+      </ul>
+    </section>
+    <section>
+      <form class="reg-card" action="masuk.html">
+        <h1>Daftar Anggota Baru</h1>
+        <p class="hint">Isi data di bawah ini. Semua kolom wajib diisi.</p>
+        <label>Nama lengkap</label><input type="text" placeholder="Sesuai kartu identitas">
+        <div class="grid2">
+          <div><label>Nama lengkap</label><div class="select">Pilih jenis anggota <span>v</span></div></div>
+          <div><label>NIM/NIS</label><input type="text" placeholder="Nomor identitas"></div>
+          <div><label>Tanggal lahir</label><input type="text" placeholder="dd/mm/yyyy"></div>
+          <div><label>Nomor HP</label><input type="text" placeholder="08xxxxxxxxxx"></div>
+        </div>
+        <label>Email</label><input type="email" placeholder="nama@gmail.com">
+        <label>Alamat</label><input type="text" placeholder="Jalan, kelurahan, kota">
+        <div class="grid2">
+          <div><label>Kata sandi</label><input type="password" placeholder="minimal 8 karakter"></div>
+          <div><label>Ulangi kata sandi</label><input type="password" placeholder="Pilih jenis anggota"></div>
+        </div>
+        <label class="agree"><input type="checkbox"> <span>Saya setuju dengan <a href="#">tata tertib perpustakaan</a> dan kebijakan privasi.</span></label>
+        <button class="submit" type="submit">Daftar sekarang</button>
+        <p class="login-link">Sudah punya akun? <a href="masuk.html">Masuk</a></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+
+#MASUK#
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PustakaKita - Masuk</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login">
+    <div class="brand">
+      <svg width="78" height="70" viewBox="0 0 78 70"><path d="M4 12 L36 20 V66 L4 58Z" fill="#0b1250"/><path d="M40 20 L66 8 V54 L40 66Z" fill="#1b2558"/><rect x="58" y="2" width="6" height="6" fill="#f2b25c"/><rect x="66" y="6" width="5" height="5" fill="#0b1250"/><rect x="62" y="12" width="5" height="5" fill="#f2b25c"/></svg>
+      <div><a href="index.html" class="logo">Pustaka<span>Kita</span></a><small>Perpustakaan Digital</small></div>
+    </div>
+    <div class="login-body">
+    <div class="blob"></div>
+    <div class="welcome">
+      <h2>Selamat Datang di Perpustakaan Digital!</h2>
+      <p>Akses buku, jurnal, dan referensi kapan saja, dan dimana saja.</p>
+    </div>
+    <svg class="illu" viewBox="0 0 420 280" fill="none">
+      <path d="M40 150C20 110 40 60 90 40C70 90 90 120 100 150Z" fill="#6c78b8"/>
+      <path d="M110 150C100 100 130 50 150 30C160 80 150 120 130 150Z" fill="#6c78b8"/>
+      <ellipse cx="200" cy="262" rx="190" ry="10" fill="#141c4a"/>
+      <rect x="215" y="70" width="150" height="180" rx="6" fill="#e8eaf2" stroke="#10163f" stroke-width="6"/>
+      <path d="M240 110 L290 125 V215 L240 200Z" fill="#10163f"/><path d="M340 110 L292 125 V215 L340 200Z" fill="#10163f"/>
+      <path d="M200 250 H380 L360 262 H220Z" fill="#6c78b8"/>
+      <rect x="40" y="205" width="130" height="35" rx="4" fill="#fff"/><rect x="30" y="170" width="150" height="38" rx="5" fill="#f2b25c"/>
+      <rect x="40" y="135" width="130" height="35" rx="4" fill="#10163f"/><rect x="60" y="215" width="110" height="18" fill="#fff"/>
+      <path d="M345 40 L355 25M365 55 L385 50" stroke="#f2b25c" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+    <form class="login-card" action="dashboard.html">
+      <h1>Masuk ke Akun Anda</h1>
+      <p class="sub">Untuk melanjutkan, Silahkan Login terlebih dahulu</p>
+      <div class="field">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="#0b1250"><circle cx="12" cy="8" r="5"/><path d="M2 22c0-6 4-9 10-9s10 3 10 9z"/></svg>
+        <span>Username</span>
+      </div>
+      <div class="field">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#0b1250"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="#0b1250" stroke-width="2.5"/></svg>
+        <span>Password</span>
+        <svg class="eye" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0b1250" stroke-width="2.2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
+      </div>
+      <div class="row"><label><input type="checkbox"> Ingat saya</label><a href="#">Lupa password?</a></div>
+      <button class="btn-login" type="submit">Masuk <span>&rarr;</span></button>
+      <p class="or">atau</p>
+      <a href="login-google.html" class="btn-google">
+        <svg width="30" height="30" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.9 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        Masuk dengan Google
+      </a>
+      <p class="reg-text">Belum punya akun? <a href="daftar.html">Daftar Sekarang</a></p>
+    </form>
+    </div>
+  </div>
+</body>
+</html>
+
+login-google#
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login dengan Google</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="g-page">
+    <form class="g-card" action="dashboard.html">
+      <div>
+        <svg width="48" height="48" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.4 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.9 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+        <h1>Login</h1>
+        <p class="desc">dengan Akun Google Anda. Akun ini akan tersedia untuk aplikasi Google lainnya di browser.</p>
+      </div>
+      <div class="g-right">
+        <input type="text" placeholder="email atau nomor telepon">
+        <a href="#" class="forgot" style="display:block">Lupa email?</a>
+        <input type="password" placeholder="password">
+        <p class="guest">Bukan komputer Anda? Gunakan mode Tamu untuk login secara pribadi. <u>Pelajari lebih lanjut cara menggunakan Mode tamu</u></p>
+      </div>
+      <div class="g-actions">
+        <button type="button" onclick="location.href='daftar.html'">Buat akun</button>
+        <button type="submit">Berikutnya</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
+
